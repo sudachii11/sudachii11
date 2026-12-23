@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[![Personal Website](https://img.shields.io/badge/Personal_Website-Coming_Soon-e5a0b8?style=for-the-badge&logo=google-chrome&logoColor=161116)](#)
+[![Personal Website](https://img.shields.io/badge/Personal_Website-Coming_Soon-#FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=161116)](#)
 
 </div>
 
