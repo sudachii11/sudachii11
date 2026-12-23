@@ -20,7 +20,7 @@
 </div>
 
 ---
-
+<div align="center">
 # My Skills
 
 ### PROGRAMMING, SCRIPTING, & MARKUP LANGUAGES
@@ -41,3 +41,4 @@
   <img src="https://skillicons.dev/icons?i=git,github,figma,canva,vscode,visualstudio,androidstudio&theme=dark" />
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
 </p>
+</div>
