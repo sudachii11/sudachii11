@@ -26,17 +26,18 @@
 ### PROGRAMMING, SCRIPTING, & MARKUP LANGUAGES
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,cs,js,ts,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,php,html,css&theme=dark" />
 </p>
 
 ### LIBRARIES, FRAMEWORKS, & DATABASES
 
 <p>
-<img src="https://skillicons.dev/icons?i=django,react,supabase,sqlite,mysql,mongodb,flutter&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
 </p>
 
 ### ENVIRONMENT & TOOLS
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,nodejs,npm,androidstudio,postman,figma,vercel,vscode,visualstudio,windows&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,figma,canva,vscode,visualstudio,androidstudio&theme=dark" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
 </p>
