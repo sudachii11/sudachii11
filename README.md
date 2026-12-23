@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**sudachii11/sudachii11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Links & Contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+<div align="center">
+
+[![Personal Website](https://img.shields.io/badge/Personal_Website-Coming_Soon-e5a0b8?style=for-the-badge&logo=google-chrome&logoColor=161116)](#)
+
+</div>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudachii11&layout=compact&theme=transparent&title_color=e5a0b8&text_color=f5dce5&bg_color=251a23&hide_border=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.demolab.com/?user=sudachii11&theme=transparent&background=251a23&ring=e5a0b8&fire=e5a0b8&currStreakLabel=e5a0b8&sideLabels=f5dce5&dates=c99bad&hide_border=true" />
+
+</div>
+
+---
+
+# My Skills
+
+### PROGRAMMING, SCRIPTING, & MARKUP LANGUAGES
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cs,js,ts,html,css&theme=dark" />
+</p>
+
+### LIBRARIES, FRAMEWORKS, & DATABASES
+
+<p>
+<img src="https://skillicons.dev/icons?i=django,react,supabase,sqlite,mysql,mongodb,flutter&theme=dark" />
+</p>
+
+### ENVIRONMENT & TOOLS
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,nodejs,npm,androidstudio,postman,figma,vercel,vscode,visualstudio,windows&theme=dark" />
+</p>
