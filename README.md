@@ -21,8 +21,10 @@
 
 ---
 <div align="center">
-# My Skills
+# MY SKILLS
+</div>
 
+<div align="center">
 ### PROGRAMMING, SCRIPTING, & MARKUP LANGUAGES
 
 <p>
