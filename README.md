@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudachii11&layout=compact&theme=transparent&title_color=FF6B6B&text_color=F5DADA&icon_color=D64545&bg_color=241719&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudachii11&layout=compact&theme=transparent&title_color=FF6B6B&text_color=F5DADA&icon_color=D64545&bg_color=241719&hide_border=true&cache_seconds=1800" />
 
 <img width="49%" src="https://streak-stats.demolab.com/?user=sudachii11&theme=transparent&background=241719&ring=FF6B6B&fire=D64545&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=D64545&hide_border=true" />
 
