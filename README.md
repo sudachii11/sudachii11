@@ -18,7 +18,7 @@
 <img height="195" width="49%" src="https://streak-stats.demolab.com/?user=sudachii11&theme=transparent&background=241719&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=D64545&sideNums=F5DADA&currStreakNum=F5DADA&border=63333D&hide_border=false" />
 
 </div>
----
+
 <div align="center">
   
 ### MY SKILLS
