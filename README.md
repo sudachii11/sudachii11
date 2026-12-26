@@ -12,20 +12,22 @@
 </div>
 
 <div align="center">
-
-
-<img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=sudachii11&layout=compact&langs_count=10&theme=transparent&title_color=FF6B6B&text_color=F5DADA&icon_color=D64545&bg_color=241719&border_color=63333D&hide_border=false&cache_seconds=1800"
-  alt="Top Languages"
-/>
-
-<img
-  width="49%"
-  alt="GitHub Contribution Streak"
-  src="https://streak-stats.demolab.com/?user=sudachii11&amp;theme=transparent&amp;background=241719&amp;ring=FF6B6B&amp;fire=FF6B6B&amp;currStreakLabel=FF6B6B&amp;sideLabels=F5DADA&amp;dates=D64545&amp;sideNums=F5DADA&amp;currStreakNum=F5DADA&amp;border=63333D&amp;hide_border=false"
-/>
-
+  <table>
+    <tr>
+      <td>
+        <img
+          src="https://github-stats-extended.vercel.app/api/top-langs/?username=sudachii11&layout=compact&langs_count=10&theme=transparent&title_color=FF6B6B&text_color=F5DADA&icon_color=D64545&bg_color=241719&border_color=63333D&hide_border=false"
+          alt="Top Languages"
+        />
+      </td>
+      <td>
+        <img
+          src="https://streak-stats.demolab.com/?user=sudachii11&theme=transparent&background=241719&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=D64545&sideNums=F5DADA&currStreakNum=F5DADA&border=63333D&hide_border=false"
+          alt="GitHub Contribution Streak"
+        />
+      </td>
+    </tr>
+  </table>
 </div>
 
 <div align="center">
