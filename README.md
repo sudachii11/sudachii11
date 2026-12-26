@@ -13,17 +13,24 @@
 
 <div align="center">
 
+<img
+  width="49%"
+  alt="Top Languages"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudachii11&amp;layout=compact&amp;langs_count=10&amp;theme=transparent&amp;title_color=FF6B6B&amp;text_color=F5DADA&amp;icon_color=D64545&amp;bg_color=241719&amp;border_color=63333D&amp;hide_border=false&amp;cache_seconds=1800"
+/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudachii11&layout=compact&langs_count=10&theme=transparent&title_color=FF6B6B&text_color=F5DADA&icon_color=D64545&bg_color=241719&border_color=63333D&hide_border=false&cache_seconds=1800" />
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=sudachii11&theme=transparent&background=241719&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=D64545&sideNums=F5DADA&currStreakNum=F5DADA&border=63333D&hide_border=false" />
+<img
+  width="49%"
+  alt="GitHub Contribution Streak"
+  src="https://streak-stats.demolab.com/?user=sudachii11&amp;theme=transparent&amp;background=241719&amp;ring=FF6B6B&amp;fire=FF6B6B&amp;currStreakLabel=FF6B6B&amp;sideLabels=F5DADA&amp;dates=D64545&amp;sideNums=F5DADA&amp;currStreakNum=F5DADA&amp;border=63333D&amp;hide_border=false"
+/>
 
 </div>
 
 <div align="center">
-  
+
 ### MY SKILLS
-  
+
 ### PROGRAMMING, SCRIPTING, & MARKUP LANGUAGES
 
 <p>
@@ -39,7 +46,8 @@
 ### ENVIRONMENT & TOOLS
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,canva,vscode,visualstudio,androidstudio&theme=dark" />
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,canva,vscode,visualstudio,androidstudio&theme=dark" />
+<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" />
 </p>
+
 </div>
