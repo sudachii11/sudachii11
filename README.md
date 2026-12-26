@@ -13,10 +13,11 @@
 
 <div align="center">
 
+
 <img
   width="49%"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=sudachii11&layout=compact&langs_count=10&theme=transparent&title_color=FF6B6B&text_color=F5DADA&icon_color=D64545&bg_color=241719&border_color=63333D&hide_border=false&cache_seconds=1800"
   alt="Top Languages"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudachii11&amp;layout=compact&amp;langs_count=10&amp;theme=transparent&amp;title_color=FF6B6B&amp;text_color=F5DADA&amp;icon_color=D64545&amp;bg_color=241719&amp;border_color=63333D&amp;hide_border=false&amp;cache_seconds=1800"
 />
 
 <img
