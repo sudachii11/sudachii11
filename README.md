@@ -18,9 +18,10 @@
         width="100%"
       />
     </td>
+
     <td width="50%" align="center">
       <img
-        src="https://streak-stats.demolab.com?user=sudachii11&theme=dark&hide_border=true&background=241719&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=F5DADA"
+        src="https://raw.githubusercontent.com/sudachii11/sudachii11/main/profile/streak.svg"
         alt="GitHub Contribution Streak"
         width="100%"
       />
