@@ -19,7 +19,7 @@
       />
     </td>
 
-    <td width="50%" align="center">
+  <td width="50%" align="center">
       <img
         src="https://raw.githubusercontent.com/sudachii11/sudachii11/main/profile/streak.svg"
         alt="GitHub Contribution Streak"
