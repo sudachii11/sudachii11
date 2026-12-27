@@ -29,7 +29,7 @@ jobs:
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=dark&hide_border=true&background=241719&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=F5DADA
+          options: user=${{ github.repository_owner }}&theme=dark&hide_border=false&border=63333D&border_radius=8&background=241719&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=F5DADA
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
