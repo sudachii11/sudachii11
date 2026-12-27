@@ -1,28 +1,31 @@
+
 <div align="center">
 
 <h2>Links & Contributions</h2>
 
 <a href="#">
-<img src="https://img.shields.io/badge/Personal_Website-Coming_Soon-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=241719" alt="Personal Website Coming Soon">
+  <img src="https://img.shields.io/badge/Personal_Website-Coming_Soon-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=241719" alt="Personal Website Coming Soon">
 </a>
 
 <br><br>
 
-<table>
-<tr>
-<td align="center">
-<img
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=sudachii11&layout=compact&langs_count=10&theme=transparent&title_color=FF6B6B&text_color=F5DADA&bg_color=241719&border_color=63333D"
-alt="Most Used Languages"
-/>
-</td>
-<td align="center">
-<img
-src="./profile/streak.svg"
-alt="GitHub Contribution Streak"
-/>
-</td>
-</tr>
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=sudachii11&layout=compact&langs_count=10&theme=transparent&title_color=FF6B6B&text_color=F5DADA&bg_color=241719&border_color=63333D"
+        alt="Most Used Languages"
+        width="100%"
+      />
+    </td>
+    <td width="50%" align="center">
+      <img
+        src="https://streak-stats.demolab.com?user=sudachii11&theme=dark&hide_border=true&background=241719&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=F5DADA"
+        alt="GitHub Contribution Streak"
+        width="100%"
+      />
+    </td>
+  </tr>
 </table>
 
 </div>
@@ -36,20 +39,20 @@ alt="GitHub Contribution Streak"
 <h3>PROGRAMMING, SCRIPTING, & MARKUP LANGUAGES</h3>
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,php,html,css&theme=dark" alt="Programming Languages">
+  <img src="https://skillicons.dev/icons?i=python,js,php,html,css&theme=dark" alt="Programming Languages">
 </p>
 
 <h3>LIBRARIES, FRAMEWORKS, & DATABASES</h3>
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="Databases">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" alt="Databases">
 </p>
 
 <h3>ENVIRONMENT & TOOLS</h3>
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,figma,canva,vscode,visualstudio,androidstudio&theme=dark" alt="Development Tools">
-<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP">
+  <img src="https://skillicons.dev/icons?i=git,github,figma,canva,vscode,visualstudio,androidstudio&theme=dark" alt="Development Tools">
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP">
 </p>
 
 </div>
