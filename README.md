@@ -1,17 +1,3 @@
-
-<div align="center">
-
-<h1>Hi, I'm Isabela 👋</h1>
-
-<p>
-A curious developer building web applications, exploring new ideas, and learning through every project.
-I'm also discovering the world of UI/UX design, continuously improving my skills, and growing as a developer and designer.
-</p>
-
-</div>
-
-<hr>
-
 <div align="center">
 
 <h2>Links & Contributions</h2>
