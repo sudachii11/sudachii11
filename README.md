@@ -8,7 +8,7 @@
 <h2>Links & Contributions</h2>
 
 <a href="#">
-  <img src="https://img.shields.io/badge/Personal_Website-Visit_Here-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=241719" alt="Personal Website">
+  <img src="https://img.shields.io/badge/Personal_Website-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=241719" alt="Personal Website coming soon">
 </a>
 
 
