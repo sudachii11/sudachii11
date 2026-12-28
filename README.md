@@ -1,6 +1,6 @@
 <div align="center">
 <h3>Hi! I'm Isabella!</h3>
-  <p> </p>
+  <p> A curious developer building web applications, exploring new ideas, and learning through every project. I'm also discovering the world of UI/UX design, continuously improving my skills, and growing as a developer and designer. </p>
 </div>
 
 <div align="center">
