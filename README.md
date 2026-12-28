@@ -8,7 +8,7 @@
 <h2>Links & Contributions</h2>
 
 <a href="https://my-porfolio-fhws62x9i-sudachii11.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Personal_Website-Development_Preview-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=241719" alt="Personal Website Development Preview">
+  <img src="https://img.shields.io/badge/Personal_Website-Development_Preview-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=241719" alt="Personal Website">
 </a>
 
 <br><br>
