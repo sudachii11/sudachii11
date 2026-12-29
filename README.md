@@ -45,7 +45,7 @@
 <h3>PROGRAMMING, SCRIPTING, & MARKUP LANGUAGES</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,php,html,css&theme=dark" alt="Programming Languages">
+  <img src="https://skillicons.dev/icons?i=java,python,js,php,html,css,cs&theme=dark" alt="Programming Languages">
 </p>
 
 <h3>LIBRARIES, FRAMEWORKS, & DATABASES</h3>
@@ -57,7 +57,7 @@
 <h3>ENVIRONMENT & TOOLS</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vercel,canva,vscode,visualstudio,androidstudio&theme=dark" alt="Development Tools">
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vercel,canva,vscode,visualstudio,androidstudio,autocad&theme=dark" alt="Development Tools">
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP">
 </p>
 
