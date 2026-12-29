@@ -25,12 +25,12 @@
     </td>
 
   <td width="50%" align="center">
-      <img
-        src="https://raw.githubusercontent.com/sudachii11/sudachii11/main/profile/streak.svg"
-        alt="GitHub Contribution Streak"
-        width="100%"
-      />
-    </td>
+  <img
+    src="https://streak-stats.demolab.com?user=sudachii11&theme=dark&hide_border=false&border_radius=5"
+    alt="GitHub Contribution Streak"
+    width="100%"
+  />
+</td>
   </tr>
 </table>
 
