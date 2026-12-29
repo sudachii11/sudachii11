@@ -57,7 +57,7 @@
 <h3>ENVIRONMENT & TOOLS</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,canva,vscode,visualstudio,androidstudio&theme=dark" alt="Development Tools">
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vercel,canva,vscode,visualstudio,androidstudio&theme=dark" alt="Development Tools">
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP">
 </p>
 
