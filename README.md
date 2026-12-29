@@ -26,7 +26,7 @@
 
   <td width="50%" align="center">
   <img
-    src="https://streak-stats.demolab.com?user=sudachii11&theme=dark&hide_border=false&border_radius=5"
+    src="https://streak-stats.demolab.com?user=sudachii11&background=241719&border=63333D&stroke=63333D&ring=FF6B6B&fire=FF6B6B&currStreakNum=F5DADA&sideNums=F5DADA&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=9CA3AF&hide_border=false"
     alt="GitHub Contribution Streak"
     width="100%"
   />
