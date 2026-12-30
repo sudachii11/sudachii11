@@ -24,15 +24,14 @@
       />
     </td>
 
-  
-
 <td width="50%" align="center">
   <img
-    src="https://streak-stats.demolab.com?user=sudachii11&theme=monokai&timezone=PHT&background=241719&border=63333D&stroke=63333D&ring=FF6B6B&fire=FF6B6B&currStreakNum=F5DADA&sideNums=F5DADA&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=9CA3AF&hide_border=false&v=1"
+    src="https://streak-stats.demolab.com?user=sudachii11&timezone=Asia%2FManila&background=241719&border=63333D&stroke=63333D&ring=FF6B6B&fire=FF6B6B&currStreakNum=F5DADA&sideNums=F5DADA&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=9CA3AF&hide_border=false&v=1"
     alt="GitHub Contribution Streak"
     width="100%"
   />
 </td>
+
 
 
   </tr>
