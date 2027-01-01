@@ -27,7 +27,7 @@
 <td width="50%" align="center">
   <img
   src="./profile/streak.svg"
-  width="49%"
+  width="100%"
   alt="GitHub Streak"
 />
 </td>
