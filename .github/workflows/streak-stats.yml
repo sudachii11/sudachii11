@@ -1,13 +1,13 @@
 
-name: Update GitHub Streak Stats
+name: Update streak stats
 
 on:
   schedule:
     - cron: "0 3 * * *"
-  workflow_dispatch:
   push:
     paths:
       - ".github/workflows/streak-stats.yml"
+  workflow_dispatch:
 
 jobs:
   build:
@@ -17,29 +17,18 @@ jobs:
       contents: write
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v7
-        with:
-          fetch-depth: 0
-
-      - name: Pull latest changes
-        run: |
-          git pull --rebase origin main
+      - uses: actions/checkout@v7
 
       - name: Generate streak stats
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&theme=dark&hide_border=false&border=63333D&border_radius=8&background=241719&ring=FF6B6B&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=F5DADA&dates=F5DADA
+          options: user=sudachii11&background=241719&border=63333D&stroke=63333D&ring=FF6B6B&fire=FF6B6B&currStreakNum=F5DADA&sideNums=F5DADA&currStreakLabel=FF6B6B&sideLabels=FF6B6B&dates=F5DADA&timezone=Asia/Manila
           path: profile/streak.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit streak stats
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add profile/streak.svg
-
-          git commit -m "Update GitHub streak stats" || exit 0
-
-          git push origin HEAD:main
+          git commit -m "Update streak stats" || exit 0
+          git push
